@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NIKE - Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">NIKE</div>
+    <nav>
+        <a href="home.html">HOME</a>
+        <a href="men.html">MEN</a>
+        <a href="women.html">WOMEN</a>
+        <a href="collection.html">COLLECTION</a>
+        <a href="feedback.html">FEEDBACK</a>
+        <a href="contact.html" class="active">CONTACT</a>
+    </nav>
+</header>
+
+<div class="main-container">
+
+    <!-- CONTACT FORM -->
+    <div class="feedback-container">
+        <h1>Send Message</h1>
+
+        <form id="contactForm">
+            <label>Name</label>
+            <input type="text" id="cname" required>
+
+            <label>Email</label>
+            <input type="email" id="cemail" required>
+<label>Mobile Number</label>
+    <input
+        type="tel"
+        id="cmobile"
+        placeholder="Enter your 10-digit mobile number"
+        pattern="[6-9]{1}[0-9]{9}"
+        required
+    >
+
+            <label>Message</label>
+            <textarea id="cmessage" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <!-- OUTPUT LIST -->
+    <div class="feedback-output">
+        <h2>Messages Received</h2>
+        <div id="contactOutput">No messages yet</div>
+    </div>
+
+</div>
+
+<script src="contact.js"></script>
+</body>
+</html>
